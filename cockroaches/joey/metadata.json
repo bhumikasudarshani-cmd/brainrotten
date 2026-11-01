@@ -1,0 +1,81 @@
+{
+  "character": "Jhaplu / Joey (Arshad Warsi / Circuit)",
+  "source": "Sanjay Keni Live Clean Studio Recording (biv21hnvHrE)",
+  "total_clips": 9,
+  "total_duration_sec": 18.7,
+  "combined_file": "combined_jhaplu_full.wav",
+  "clips": [
+    {
+      "file": "jhaplu_01.wav",
+      "character": "Jhaplu / Joey (Arshad Warsi / Circuit)",
+      "start_sec": 153.5,
+      "end_sec": 154.86,
+      "duration_sec": 1.36,
+      "text": "Bhai apun kya bolta hai sun!"
+    },
+    {
+      "file": "jhaplu_02.wav",
+      "character": "Jhaplu / Joey (Arshad Warsi / Circuit)",
+      "start_sec": 155.12,
+      "end_sec": 156.58,
+      "duration_sec": 1.46,
+      "text": "Circuit style: tension nahi lene ka mamu!"
+    },
+    {
+      "file": "jhaplu_03.wav",
+      "character": "Jhaplu / Joey (Arshad Warsi / Circuit)",
+      "start_sec": 157.92,
+      "end_sec": 160.26,
+      "duration_sec": 2.34,
+      "text": "Bhai ne bola Oggy ko chhodne ka toh chhodne ka!"
+    },
+    {
+      "file": "jhaplu_04.wav",
+      "character": "Jhaplu / Joey (Arshad Warsi / Circuit)",
+      "start_sec": 160.56,
+      "end_sec": 164.02,
+      "duration_sec": 3.46,
+      "text": "Apun seedha khopdi mein ghus jayega mamu!"
+    },
+    {
+      "file": "jhaplu_05.wav",
+      "character": "Jhaplu / Joey (Arshad Warsi / Circuit)",
+      "start_sec": 164.36,
+      "end_sec": 166.7,
+      "duration_sec": 2.34,
+      "text": "Bhai ka order hai, clear cut!"
+    },
+    {
+      "file": "jhaplu_06.wav",
+      "character": "Jhaplu / Joey (Arshad Warsi / Circuit)",
+      "start_sec": 166.96,
+      "end_sec": 168.18,
+      "duration_sec": 1.22,
+      "text": "Chal nikal le yahan se patli gali se!"
+    },
+    {
+      "file": "jhaplu_07.wav",
+      "character": "Jhaplu / Joey (Arshad Warsi / Circuit)",
+      "start_sec": 168.36,
+      "end_sec": 170.02,
+      "duration_sec": 1.66,
+      "text": "Bhai ka plan kabhi fail nahi hota!"
+    },
+    {
+      "file": "jhaplu_08.wav",
+      "character": "Jhaplu / Joey (Arshad Warsi / Circuit)",
+      "start_sec": 170.4,
+      "end_sec": 171.66,
+      "duration_sec": 1.26,
+      "text": "Apun cockroach gang ka leader hai samjha!"
+    },
+    {
+      "file": "jhaplu_09.wav",
+      "character": "Jhaplu / Joey (Arshad Warsi / Circuit)",
+      "start_sec": 172.16,
+      "end_sec": 173.8,
+      "duration_sec": 1.64,
+      "text": "Bole toh ekdum rapchik!"
+    }
+  ]
+}

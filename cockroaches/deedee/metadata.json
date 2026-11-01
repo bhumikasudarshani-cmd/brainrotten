@@ -1,0 +1,97 @@
+{
+  "character": "Paplu / Dee Dee (Paresh Rawal / Baburao)",
+  "source": "Sanjay Keni Live Clean Studio Recording (biv21hnvHrE)",
+  "total_clips": 11,
+  "total_duration_sec": 23.7,
+  "combined_file": "combined_paplu_full.wav",
+  "clips": [
+    {
+      "file": "paplu_01.wav",
+      "character": "Paplu / Dee Dee (Paresh Rawal / Baburao)",
+      "start_sec": 128.08,
+      "end_sec": 129.46,
+      "duration_sec": 1.38,
+      "text": "Utha le re baba utha le!"
+    },
+    {
+      "file": "paplu_02.wav",
+      "character": "Paplu / Dee Dee (Paresh Rawal / Baburao)",
+      "start_sec": 129.92,
+      "end_sec": 135.06,
+      "duration_sec": 5.14,
+      "text": "Mere ko nahi re, in dono ko utha le!"
+    },
+    {
+      "file": "paplu_03.wav",
+      "character": "Paplu / Dee Dee (Paresh Rawal / Baburao)",
+      "start_sec": 135.56,
+      "end_sec": 137.02,
+      "duration_sec": 1.46,
+      "text": "Khopdi phod saale ka!"
+    },
+    {
+      "file": "paplu_04.wav",
+      "character": "Paplu / Dee Dee (Paresh Rawal / Baburao)",
+      "start_sec": 137.12,
+      "end_sec": 138.34,
+      "duration_sec": 1.22,
+      "text": "Baburao ka style hai ye!"
+    },
+    {
+      "file": "paplu_05.wav",
+      "character": "Paplu / Dee Dee (Paresh Rawal / Baburao)",
+      "start_sec": 138.72,
+      "end_sec": 139.66,
+      "duration_sec": 0.94,
+      "text": "Oggy ko chhod de re baba, bhookh lagi hai!"
+    },
+    {
+      "file": "paplu_06.wav",
+      "character": "Paplu / Dee Dee (Paresh Rawal / Baburao)",
+      "start_sec": 139.88,
+      "end_sec": 140.74,
+      "duration_sec": 0.86,
+      "text": "Mera khana kahan hai re baba?"
+    },
+    {
+      "file": "paplu_07.wav",
+      "character": "Paplu / Dee Dee (Paresh Rawal / Baburao)",
+      "start_sec": 141.0,
+      "end_sec": 143.7,
+      "duration_sec": 2.7,
+      "text": "Ye kaisa chakkar chal raha hai re baba?"
+    },
+    {
+      "file": "paplu_08.wav",
+      "character": "Paplu / Dee Dee (Paresh Rawal / Baburao)",
+      "start_sec": 144.2,
+      "end_sec": 146.26,
+      "duration_sec": 2.06,
+      "text": "Utha le re baba utha le!"
+    },
+    {
+      "file": "paplu_09.wav",
+      "character": "Paplu / Dee Dee (Paresh Rawal / Baburao)",
+      "start_sec": 146.6,
+      "end_sec": 149.1,
+      "duration_sec": 2.5,
+      "text": "Chalo khane chalte hain!"
+    },
+    {
+      "file": "paplu_10.wav",
+      "character": "Paplu / Dee Dee (Paresh Rawal / Baburao)",
+      "start_sec": 149.36,
+      "end_sec": 150.74,
+      "duration_sec": 1.38,
+      "text": "Mast plan hai re baba!"
+    },
+    {
+      "file": "paplu_11.wav",
+      "character": "Paplu / Dee Dee (Paresh Rawal / Baburao)",
+      "start_sec": 151.16,
+      "end_sec": 152.7,
+      "duration_sec": 1.54,
+      "text": "Clean dialogue line 11"
+    }
+  ]
+}

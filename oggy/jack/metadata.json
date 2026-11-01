@@ -1,0 +1,113 @@
+{
+  "character": "Jack (Sunny Deol)",
+  "source": "Sanjay Keni Live Clean Studio Recording (biv21hnvHrE)",
+  "total_clips": 13,
+  "total_duration_sec": 21.5,
+  "combined_file": "combined_jack_full.wav",
+  "clips": [
+    {
+      "file": "jack_01.wav",
+      "character": "Jack (Sunny Deol)",
+      "start_sec": 68.64,
+      "end_sec": 69.5,
+      "duration_sec": 0.86,
+      "text": "Oye!"
+    },
+    {
+      "file": "jack_02.wav",
+      "character": "Jack (Sunny Deol)",
+      "start_sec": 69.8,
+      "end_sec": 70.66,
+      "duration_sec": 0.86,
+      "text": "Tod dunga, phod dunga!"
+    },
+    {
+      "file": "jack_03.wav",
+      "character": "Jack (Sunny Deol)",
+      "start_sec": 70.96,
+      "end_sec": 72.3,
+      "duration_sec": 1.34,
+      "text": "Mere bhai ko chhod de!"
+    },
+    {
+      "file": "jack_04.wav",
+      "character": "Jack (Sunny Deol)",
+      "start_sec": 72.56,
+      "end_sec": 74.38,
+      "duration_sec": 1.82,
+      "text": "Warna main surgical strike kar dunga!"
+    },
+    {
+      "file": "jack_05.wav",
+      "character": "Jack (Sunny Deol)",
+      "start_sec": 74.96,
+      "end_sec": 77.74,
+      "duration_sec": 2.78,
+      "text": "Mera bhai deewar hai deewar!"
+    },
+    {
+      "file": "jack_06.wav",
+      "character": "Jack (Sunny Deol)",
+      "start_sec": 78.08,
+      "end_sec": 79.46,
+      "duration_sec": 1.38,
+      "text": "Sunny Deol ka hathoda chalega!"
+    },
+    {
+      "file": "jack_07.wav",
+      "character": "Jack (Sunny Deol)",
+      "start_sec": 79.64,
+      "end_sec": 80.58,
+      "duration_sec": 0.94,
+      "text": "Seedhi tarah se mere bhai ko chhod de!"
+    },
+    {
+      "file": "jack_08.wav",
+      "character": "Jack (Sunny Deol)",
+      "start_sec": 81.0,
+      "end_sec": 83.06,
+      "duration_sec": 2.06,
+      "text": "Warna tod dunga, phod dunga!"
+    },
+    {
+      "file": "jack_09.wav",
+      "character": "Jack (Sunny Deol)",
+      "start_sec": 83.48,
+      "end_sec": 85.38,
+      "duration_sec": 1.9,
+      "text": "Mera bhai chirkut nahi hai!"
+    },
+    {
+      "file": "jack_10.wav",
+      "character": "Jack (Sunny Deol)",
+      "start_sec": 85.6,
+      "end_sec": 86.78,
+      "duration_sec": 1.18,
+      "text": "Oye chhod de use!"
+    },
+    {
+      "file": "jack_11.wav",
+      "character": "Jack (Sunny Deol)",
+      "start_sec": 87.04,
+      "end_sec": 87.9,
+      "duration_sec": 0.86,
+      "text": "Abhi batata hoon tumko!"
+    },
+    {
+      "file": "jack_12.wav",
+      "character": "Jack (Sunny Deol)",
+      "start_sec": 88.2,
+      "end_sec": 89.78,
+      "duration_sec": 1.58,
+      "text": "Dhai kilo ka haath padega toh uthega nahi!"
+    },
+    {
+      "file": "jack_13.wav",
+      "character": "Jack (Sunny Deol)",
+      "start_sec": 90.04,
+      "end_sec": 91.0,
+      "duration_sec": 0.96,
+      "text": "Tod phod ke rakh dunga!"
+    }
+  ]
+}

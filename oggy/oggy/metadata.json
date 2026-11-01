@@ -1,0 +1,105 @@
+{
+  "character": "Oggy (Shah Rukh Khan)",
+  "source": "Sanjay Keni Live Clean Studio Recording (biv21hnvHrE)",
+  "total_clips": 12,
+  "total_duration_sec": 18.4,
+  "combined_file": "combined_oggy_full.wav",
+  "clips": [
+    {
+      "file": "oggy_01.wav",
+      "character": "Oggy (Shah Rukh Khan)",
+      "start_sec": 45.06,
+      "end_sec": 47.92,
+      "duration_sec": 2.86,
+      "text": "Subah-subah swimming karne ka mazaa hi kuch aur hai! I just love swimming!"
+    },
+    {
+      "file": "oggy_02.wav",
+      "character": "Oggy (Shah Rukh Khan)",
+      "start_sec": 48.94,
+      "end_sec": 50.28,
+      "duration_sec": 1.34,
+      "text": "Arre meri poonch ko kya hua? Isko problem kya hai?"
+    },
+    {
+      "file": "oggy_03.wav",
+      "character": "Oggy (Shah Rukh Khan)",
+      "start_sec": 51.26,
+      "end_sec": 52.64,
+      "duration_sec": 1.38,
+      "text": "Meri poonch ko chhod de! Jab tak hai jaan!"
+    },
+    {
+      "file": "oggy_04.wav",
+      "character": "Oggy (Shah Rukh Khan)",
+      "start_sec": 54.22,
+      "end_sec": 55.4,
+      "duration_sec": 1.18,
+      "text": "Kahan ho bhaiya, aao na!"
+    },
+    {
+      "file": "oggy_05.wav",
+      "character": "Oggy (Shah Rukh Khan)",
+      "start_sec": 55.66,
+      "end_sec": 56.72,
+      "duration_sec": 1.06,
+      "text": "Kahan ho bhaiya, jaldi aao!"
+    },
+    {
+      "file": "oggy_06.wav",
+      "character": "Oggy (Shah Rukh Khan)",
+      "start_sec": 57.3,
+      "end_sec": 58.6,
+      "duration_sec": 1.3,
+      "text": "Warna meri Chennai Express pakad ke aao!"
+    },
+    {
+      "file": "oggy_07.wav",
+      "character": "Oggy (Shah Rukh Khan)",
+      "start_sec": 58.7,
+      "end_sec": 59.48,
+      "duration_sec": 0.78,
+      "text": "Bachaao bhaiya, bachaao!"
+    },
+    {
+      "file": "oggy_08.wav",
+      "character": "Oggy (Shah Rukh Khan)",
+      "start_sec": 59.7,
+      "end_sec": 60.76,
+      "duration_sec": 1.06,
+      "text": "Bhaiya mujhe bacha lo!"
+    },
+    {
+      "file": "oggy_09.wav",
+      "character": "Oggy (Shah Rukh Khan)",
+      "start_sec": 60.94,
+      "end_sec": 61.92,
+      "duration_sec": 0.98,
+      "text": "Arre meri poonch chhod do re!"
+    },
+    {
+      "file": "oggy_10.wav",
+      "character": "Oggy (Shah Rukh Khan)",
+      "start_sec": 62.34,
+      "end_sec": 63.16,
+      "duration_sec": 0.82,
+      "text": "Bhaiya jaldi aao!"
+    },
+    {
+      "file": "oggy_11.wav",
+      "character": "Oggy (Shah Rukh Khan)",
+      "start_sec": 63.42,
+      "end_sec": 65.2,
+      "duration_sec": 1.78,
+      "text": "Bachaao re baba bachaao!"
+    },
+    {
+      "file": "oggy_12.wav",
+      "character": "Oggy (Shah Rukh Khan)",
+      "start_sec": 65.42,
+      "end_sec": 66.5,
+      "duration_sec": 1.08,
+      "text": "Clean dialogue line 12"
+    }
+  ]
+}

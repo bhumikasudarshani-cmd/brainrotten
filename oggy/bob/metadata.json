@@ -1,0 +1,41 @@
+{
+  "character": "Bob (Shakti Kapoor)",
+  "source": "Sanjay Keni Live Clean Studio Recording (biv21hnvHrE)",
+  "total_clips": 4,
+  "total_duration_sec": 13.8,
+  "combined_file": "combined_bob_full.wav",
+  "clips": [
+    {
+      "file": "bob_01.wav",
+      "character": "Bob (Shakti Kapoor)",
+      "start_sec": 91.52,
+      "end_sec": 92.34,
+      "duration_sec": 0.82,
+      "text": "Aau!"
+    },
+    {
+      "file": "bob_02.wav",
+      "character": "Bob (Shakti Kapoor)",
+      "start_sec": 92.56,
+      "end_sec": 94.34,
+      "duration_sec": 1.78,
+      "text": "Main hoon Bob, Shakti Kapoor style!"
+    },
+    {
+      "file": "bob_03.wav",
+      "character": "Bob (Shakti Kapoor)",
+      "start_sec": 94.48,
+      "end_sec": 98.5,
+      "duration_sec": 4.02,
+      "text": "Oggy ko chhod de warna main sabko dekh loonga aau!"
+    },
+    {
+      "file": "bob_04.wav",
+      "character": "Bob (Shakti Kapoor)",
+      "start_sec": 98.76,
+      "end_sec": 105.2,
+      "duration_sec": 6.44,
+      "text": "Nandu sabka bandhu, aau lallu!"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "character": "Taplu / Marky (Akshay Kumar)",
+  "source": "Sanjay Keni Live Clean Studio Recording (biv21hnvHrE)",
+  "total_clips": 9,
+  "total_duration_sec": 20.4,
+  "combined_file": "combined_taplu_full.wav",
+  "clips": [
+    {
+      "file": "taplu_01.wav",
+      "character": "Taplu / Marky (Akshay Kumar)",
+      "start_sec": 105.82,
+      "end_sec": 106.56,
+      "duration_sec": 0.74,
+      "text": "Tapori Taplu mera naam!"
+    },
+    {
+      "file": "taplu_02.wav",
+      "character": "Taplu / Marky (Akshay Kumar)",
+      "start_sec": 107.06,
+      "end_sec": 108.88,
+      "duration_sec": 1.82,
+      "text": "Rowdy Rathore style: Chinta ta chita chita chinta ta ta!"
+    },
+    {
+      "file": "taplu_03.wav",
+      "character": "Taplu / Marky (Akshay Kumar)",
+      "start_sec": 109.3,
+      "end_sec": 111.12,
+      "duration_sec": 1.82,
+      "text": "Don't angry me!"
+    },
+    {
+      "file": "taplu_04.wav",
+      "character": "Taplu / Marky (Akshay Kumar)",
+      "start_sec": 111.54,
+      "end_sec": 114.48,
+      "duration_sec": 2.94,
+      "text": "Agar humko gussa aa gaya toh bhookh lag jayegi mamu!"
+    },
+    {
+      "file": "taplu_05.wav",
+      "character": "Taplu / Marky (Akshay Kumar)",
+      "start_sec": 114.78,
+      "end_sec": 117.64,
+      "duration_sec": 2.86,
+      "text": "Chinta ta chita chita ta ta!"
+    },
+    {
+      "file": "taplu_06.wav",
+      "character": "Taplu / Marky (Akshay Kumar)",
+      "start_sec": 118.06,
+      "end_sec": 119.84,
+      "duration_sec": 1.78,
+      "text": "Hum se panga mat lena!"
+    },
+    {
+      "file": "taplu_07.wav",
+      "character": "Taplu / Marky (Akshay Kumar)",
+      "start_sec": 120.1,
+      "end_sec": 121.48,
+      "duration_sec": 1.38,
+      "text": "Seedhi tarah se nikal jao warna band bajegi!"
+    },
+    {
+      "file": "taplu_08.wav",
+      "character": "Taplu / Marky (Akshay Kumar)",
+      "start_sec": 121.66,
+      "end_sec": 125.04,
+      "duration_sec": 3.38,
+      "text": "Apun ka time shuru hota hai ab!"
+    },
+    {
+      "file": "taplu_09.wav",
+      "character": "Taplu / Marky (Akshay Kumar)",
+      "start_sec": 125.5,
+      "end_sec": 127.2,
+      "duration_sec": 1.7,
+      "text": "Clean dialogue line 9"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "character": "Chingum",
+  "slug": "chingum",
+  "total_clips": 3,
+  "total_duration_sec": 19.4,
+  "best_1min_clips_count": 3,
+  "best_1min_duration_sec": 19.4,
+  "combined_best_1min_m4a": "combined_chingum_1min.m4a",
+  "combined_best_1min_mp3": "combined_chingum_1min.mp3",
+  "combined_best_1min_wav": "combined_chingum_1min.wav",
+  "combined_full_m4a": "combined_chingum_full.m4a",
+  "combined_full_mp3": "combined_chingum_full.mp3",
+  "combined_full_wav": "combined_chingum_full.wav",
+  "clips": [
+    {
+      "clip_id": 1,
+      "file_m4a": "chingum_01.m4a",
+      "file_mp3": "chingum_01.mp3",
+      "file_wav": "chingum_01.wav",
+      "character": "Chingum",
+      "video": "motu_patlu_jhatka_shaadi_clean_vocals.mp4",
+      "start": "00:07:29",
+      "end": "00:07:35",
+      "duration_sec": 6.28,
+      "is_in_best_1min": true,
+      "text": "Aiyyo amma! Ruko, ruko, ruko! Stop in the name of law! Aiyyo amma!"
+    },
+    {
+      "clip_id": 2,
+      "file_m4a": "chingum_02.m4a",
+      "file_mp3": "chingum_02.mp3",
+      "file_wav": "chingum_02.wav",
+      "character": "Chingum",
+      "video": "motu_patlu_jhatka_shaadi_clean_vocals.mp4",
+      "start": "00:07:44",
+      "end": "00:07:51",
+      "duration_sec": 7.28,
+      "is_in_best_1min": true,
+      "text": "Kanoon ki kasam, Bharat Mata ki kasam, main us ghode ko nahi chhodega! Nahi, nahi, nahi, nahi, nahi! Ruk jao!"
+    },
+    {
+      "clip_id": 3,
+      "file_m4a": "chingum_03.m4a",
+      "file_mp3": "chingum_03.mp3",
+      "file_wav": "chingum_03.wav",
+      "character": "Chingum",
+      "video": "motu_patlu_jhatka_shaadi_clean_vocals.mp4",
+      "start": "00:08:39",
+      "end": "00:08:44",
+      "duration_sec": 5.28,
+      "is_in_best_1min": true,
+      "text": "Oye, stop in the name of law! Tumhe Hindustan ki kasam, Bharat Mata ki kasam!"
+    }
+  ]
+}

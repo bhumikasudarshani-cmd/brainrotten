@@ -1,0 +1,60 @@
+{
+  "retrievedAt": "2026-10-27",
+  "selection": "Four gameplay URLs supplied by the user for use as video backgrounds. The duplicated LofyMQts7hY URL is included once.",
+  "processing": "Bounded excerpt downloaded without cookies/sign-in; audio removed; centered portrait crop; resized to 720x1280 at 24fps; H.264/yuv420p MP4.",
+  "rightsNote": "Reuse statements below describe uploader metadata, not an independent guarantee of game-publisher rights. Keep credits with redistributed demos. The user explicitly requested these supplied clips as backgrounds.",
+  "clips": [
+    {
+      "id": "subway-surfers",
+      "file": "subway-surfers.mp4",
+      "sourceUrl": "https://www.youtube.com/watch?v=i0M4ARe9v0Y",
+      "title": "Subway Surfers (2026) - Gameplay [4K 16x9] No Copyright",
+      "uploader": "Subway Surfers",
+      "sourceDurationSeconds": 311,
+      "excerptStartSeconds": 0,
+      "excerptDurationSeconds": 60,
+      "licenseMetadata": null,
+      "uploaderReuseClaim": "FREE TO USE - NO COPYRIGHT",
+      "attribution": "Subway Surfers gameplay — Subway Surfers, https://www.youtube.com/watch?v=i0M4ARe9v0Y. Excerpted, muted, cropped, resized and overlaid."
+    },
+    {
+      "id": "gta-stunts",
+      "file": "gta-stunts.mp4",
+      "sourceUrl": "https://www.youtube.com/watch?v=KvS0MLj5IIE",
+      "title": "GTA 5 - Jump Stunts EP.27 Free To Use NO COPYRIGHT GAMEPLAY",
+      "uploader": "RipstaStylez",
+      "sourceDurationSeconds": 25,
+      "excerptStartSeconds": 0,
+      "excerptDurationSeconds": 25,
+      "licenseMetadata": "Creative Commons Attribution license (reuse allowed)",
+      "uploaderReuseClaim": "Description identifies original gameplay as free to use and states Creative Commons - Attribution.",
+      "attribution": "GTA 5 - Jump Stunts EP.27 — RipstaStylez, https://www.youtube.com/watch?v=KvS0MLj5IIE, Creative Commons Attribution. Muted, cropped, resized and overlaid. Original soundtrack is not included."
+    },
+    {
+      "id": "minecraft-lava",
+      "file": "minecraft-lava.mp4",
+      "sourceUrl": "https://www.youtube.com/watch?v=LofyMQts7hY",
+      "title": "Minecraft Parkour Gameplay - NO COPYRIGHT (4K QUALITY)",
+      "uploader": "BlockVista - No Copyright Gameplay",
+      "sourceDurationSeconds": 59,
+      "excerptStartSeconds": 0,
+      "excerptDurationSeconds": 59,
+      "licenseMetadata": null,
+      "uploaderReuseClaim": "Description says the gameplay may be used on any social media.",
+      "attribution": "Minecraft Parkour Gameplay — BlockVista - No Copyright Gameplay, https://www.youtube.com/watch?v=LofyMQts7hY. Muted, cropped, resized and overlaid."
+    },
+    {
+      "id": "minecraft-end",
+      "file": "minecraft-end.mp4",
+      "sourceUrl": "https://www.youtube.com/watch?v=1nIGWHLMsFA",
+      "title": "Minecraft Parkour Gameplay - NO COPYRIGHT (4K QUALITY)",
+      "uploader": "BlockVista - No Copyright Gameplay",
+      "sourceDurationSeconds": 59,
+      "excerptStartSeconds": 0,
+      "excerptDurationSeconds": 59,
+      "licenseMetadata": null,
+      "uploaderReuseClaim": "Description says the gameplay may be used on any social media.",
+      "attribution": "Minecraft Parkour Gameplay — BlockVista - No Copyright Gameplay, https://www.youtube.com/watch?v=1nIGWHLMsFA. Muted, cropped, resized and overlaid."
+    }
+  ]
+}

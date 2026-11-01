@@ -1,0 +1,64 @@
+name: CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Build, typecheck, lint, test
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9.15.9
+
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build
+        run: pnpm build
+
+      - name: Type-check
+        run: pnpm typecheck
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Test
+        run: pnpm test
+
+      - name: Validate AWS templates
+        run: |
+          python -m pip install cfn-lint==1.48.1
+          cfn-lint infra/site/template.yaml infra/sam/template.yaml
+
+      - name: Build and verify static demo
+        run: |
+          pnpm build:demo
+          pnpm release:verify
+
+      - name: Save demo artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: brainrotten-static-demo
+          path: apps/web/demo-dist/
+          retention-days: 7
