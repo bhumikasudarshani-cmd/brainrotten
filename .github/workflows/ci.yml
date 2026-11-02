@@ -8,6 +8,12 @@ on:
     branches: [main, develop]
   pull_request:
     branches: [main]
+  workflow_dispatch:
+    inputs:
+      deploy_all:
+        description: Deploy the website and build the backend image even if nothing changed
+        type: boolean
+        default: true
 
 permissions:
   contents: read
@@ -54,16 +60,31 @@ jobs:
 
   changes:
     name: Detect what changed
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
     outputs:
-      site: ${{ steps.filter.outputs.site }}
-      backend: ${{ steps.filter.outputs.backend }}
+      site: ${{ inputs.deploy_all && 'true' || steps.filter.outputs.site }}
+      backend: ${{ inputs.deploy_all && 'true' || steps.filter.outputs.backend }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      # Compare with the last commit whose CI run succeeded, so changes from a failed run still deploy next time.
+      - name: Last successful run
+        id: base
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sha="$(gh api "repos/${{ github.repository }}/actions/workflows/ci.yml/runs?branch=main&status=success&per_page=1" --jq '.workflow_runs[0].head_sha // empty')"
+          if [ -z "$sha" ] || ! git merge-base --is-ancestor "$sha" HEAD; then sha="${{ github.event.before }}"; fi
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
       - uses: dorny/paths-filter@v3
         id: filter
         with:
+          base: ${{ steps.base.outputs.sha }}
           filters: |
             site:
               - 'apps/web/**'
