@@ -88,7 +88,9 @@ jobs:
           filters: |
             site:
               - 'apps/web/**'
-              - 'packages/contracts/**'
+              - 'apps/companion/**'
+              - 'packages/**'
+              - 'scripts/build-mcp-package.mjs'
               - 'infra/site/**'
               - 'scripts/ci/deploy-site.sh'
               - 'pnpm-lock.yaml'
@@ -134,7 +136,7 @@ jobs:
           node-version-file: .nvmrc
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      - run: pnpm --filter @brainrot/contracts build
+      - run: pnpm build
       - uses: aws-actions/configure-aws-credentials@v4
         with:
           role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
